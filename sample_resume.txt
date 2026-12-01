@@ -1,0 +1,14 @@
+John Doe
+Software Engineer
+
+Summary
+Experienced Python developer with strong skills in Flask, REST APIs, SQL, and data analysis. Skilled in building scalable web applications and working with cross-functional teams.
+
+Skills
+Python, Flask, REST APIs, SQL, PostgreSQL, Docker, Git, Data Analysis
+
+Experience
+Senior Software Engineer, ABC Tech
+- Built and maintained REST APIs using Python and Flask.
+- Improved performance of SQL queries and built analytics dashboards.
+- Collaborated with product and design teams to deliver features.

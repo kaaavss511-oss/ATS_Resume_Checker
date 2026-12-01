@@ -1,0 +1,1 @@
+We are looking for a Python developer with experience in Flask, REST APIs, SQL, and data analysis. The candidate should be comfortable working in a team and building scalable backend systems.
