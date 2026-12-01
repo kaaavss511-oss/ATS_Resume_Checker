@@ -1,4 +1,4 @@
 @echo off
-cd /d C:\users\admin\ondrive\ATS
-streamlit run app.py
+cd /d "%~dp0"
+python run_app.py
 pause

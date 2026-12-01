@@ -12,6 +12,9 @@ url = f"http://localhost:{port}/"
 
 
 def _get_python_executable() -> str:
+    if sys.prefix != sys.base_prefix:
+        return str(Path(sys.executable).resolve())
+
     venv_python = BASE_DIR / ".venv" / "Scripts" / "python.exe"
     if venv_python.exists():
         return str(venv_python)
